@@ -3495,69 +3495,37 @@ main:focus {
     }
 }
 
-/* Release changelog */
-.changelog {
-    max-width: 1050px;
+/* Homepage updates */
+.home-updates {
+    border-top: 1px solid var(--border-color);
+    padding-block: 1.65rem 2.5rem;
     text-shadow: none;
 }
 
-.changelog-hero {
-    padding: clamp(1.25rem, 4vw, 3rem) 0 2rem;
-    border-bottom: 1px solid var(--border-color);
-    margin-bottom: 1.75rem;
+.home-updates-header {
+    margin-bottom: 1rem;
 }
 
-.changelog-hero h1 {
-    font-size: clamp(2.25rem, 6vw, 4.5rem);
-    line-height: 1.02;
-    letter-spacing: -.045em;
-    text-transform: none;
-    color: #f0f6fc;
-    margin: .3rem 0 .8rem;
+.home-updates-header .portfolio-heading {
+    margin: 0;
 }
 
-.changelog-hero p:not(.section-kicker) {
-    max-width: 57ch;
-    color: var(--text-secondary);
+.home-updates-header h2 {
+    margin-bottom: .25rem;
 }
 
-.changelog-jump,
-.changelog-source {
-    display: inline-block;
-    color: var(--accent-cyan);
-    margin-top: .85rem;
-    font-size: .9rem;
-    text-decoration: underline;
-    text-underline-offset: .24em;
-}
-
-.changelog-section-title {
-    color: var(--text-primary);
-    font-size: .78rem;
-    font-family: var(--font-mono);
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    margin-bottom: .8rem;
-}
-
-.changelog-grid {
+.home-updates-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: .9rem;
     list-style: none;
 }
 
-.changelog-card {
+.home-updates-grid .changelog-card {
     min-width: 0;
-    padding: clamp(1rem, 3vw, 1.65rem);
+    padding: 1rem;
     border: 1px solid var(--border-color);
     background: var(--bg-card);
-}
-
-.changelog-card-lead {
-    grid-column: 1 / -1;
-    border-top: 2px solid var(--accent-cyan);
-    background: linear-gradient(125deg, #15252f, var(--bg-card) 66%);
 }
 
 .changelog-meta {
@@ -3592,7 +3560,7 @@ main:focus {
     font-family: var(--font-mono);
 }
 
-.changelog article h3 {
+.home-updates-grid h3 {
     color: #f0f6fc;
     font-size: clamp(1.08rem, 2.4vw, 1.45rem);
     line-height: 1.25;
@@ -3600,73 +3568,35 @@ main:focus {
     overflow-wrap: anywhere;
 }
 
-.changelog .changelog-card-lead h3 {
-    font-size: clamp(1.4rem, 3.8vw, 2.45rem);
+.home-updates-grid h3 a {
+    color: inherit;
+    text-decoration: none;
 }
 
-.changelog-description {
-    max-width: 68ch;
-    margin-top: .55rem;
-    overflow-wrap: anywhere;
-}
-
-.changelog-highlights {
-    padding-inline-start: 1.1rem;
-    margin-top: .55rem;
-}
-
-.changelog-history {
-    margin-top: 2rem;
-}
-
-.changelog-archive {
-    border-top: 1px solid var(--border-color);
-    border-bottom: 1px solid var(--border-color);
-}
-
-.changelog-archive + .changelog-archive {
-    border-top: 0;
-}
-
-.changelog-archive summary {
-    padding: .8rem .55rem;
-    cursor: pointer;
+.home-updates-grid h3 a:is(:hover, :focus-visible) {
     color: var(--accent-cyan);
+    text-decoration: underline;
+    text-underline-offset: .2em;
 }
 
-.changelog-archive summary:hover {
-    background: var(--bg-card);
-}
-
-.changelog-count {
-    margin-inline-start: .5rem;
-    color: var(--text-secondary);
-    font-size: .82rem;
-}
-
-.changelog-archive-list {
-    list-style: none;
-    padding-inline-start: 1rem;
-}
-
-.changelog-archive-list > li {
-    padding: 1rem .8rem;
-    border-top: 1px solid var(--border-color);
-}
-
-.changelog :is(a, summary):focus-visible {
+.home-updates-grid h3 a:focus-visible {
     outline: 2px solid var(--accent-cyan);
     outline-offset: 3px;
 }
 
-@media (max-width: 820px) {
-    .changelog-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+.home-update-arrow {
+    color: var(--accent-cyan);
+    font-size: .8em;
 }
 
-@media (max-width: 560px) {
-    .changelog-grid {
+.home-updates-grid .changelog-description {
+    margin-top: .55rem;
+    font-size: .9rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 820px) {
+    .home-updates-grid {
         grid-template-columns: minmax(0, 1fr);
     }
 }

@@ -4,13 +4,9 @@
     {% assign release_note = site.data.release_notes[entry.id][page.lang] %}
     {% assign title = release_note.title | default: entry.name | default: entry.title %}
     {% assign summary = release_note.summary %}
-    {% assign highlights = release_note.highlights %}
-    {% assign source_label = ui.timeline_release_source %}
 {% else %}
     {% assign title = entry.title[page.lang] %}
     {% assign summary = entry.summary[page.lang] %}
-    {% assign highlights = nil %}
-    {% assign source_label = ui.timeline_update_source %}
 {% endif %}
 <article>
     <div class="changelog-meta">
@@ -18,12 +14,6 @@
         <time datetime="{{ entry.date | date: "%Y-%m-%d" }}">{{ entry.date | date: ui.timeline_date }}</time>
     </div>
     <p class="changelog-project">{{ entry.project | escape }}{% if entry.kind == 'release' %} <span>· {{ entry.title | escape }}</span>{% endif %}</p>
-    <h3>{{ title | escape }}</h3>
+    <h3><a href="{{ entry.url | escape }}">{{ title | escape }} <span class="home-update-arrow" aria-hidden="true">↗</span></a></h3>
     {% if summary %}<p class="changelog-description">{{ summary | escape }}</p>{% endif %}
-    {% if highlights.size > 0 %}
-    <ul class="changelog-highlights">
-        {% for highlight in highlights %}<li>{{ highlight | escape }}</li>{% endfor %}
-    </ul>
-    {% endif %}
-    <a class="changelog-source" href="{{ entry.url | escape }}" aria-label="{{ source_label }}: {{ entry.project | escape }}{% if entry.kind == 'release' %} {{ entry.title | escape }}{% endif %}">{{ source_label }} <span aria-hidden="true">↗</span></a>
 </article>

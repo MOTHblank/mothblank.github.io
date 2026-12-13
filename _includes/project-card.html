@@ -32,9 +32,15 @@
         </div>
         <div class="project-actions">
             <a class="project-link" href="{% if lang == 'pt-BR' %}/pt-BR{% endif %}/projects/{{ project.id }}.html">{% if lang == 'pt-BR' %}Detalhes{% else %}Details{% endif %}</a>
+            {% if project.download_url %}
+            <a class="project-link" href="{{ project.download_url | escape }}" target="_blank" rel="noopener noreferrer">
+                {% if lang == "pt-BR" %}Baixar{% else %}Download{% endif %} ↗
+            </a>
+            {% elsif project.repository_url %}
             <a class="project-link" href="{{ project.repository_url }}" target="_blank" rel="noopener noreferrer">
                 {% if lang == "pt-BR" %}Repositório{% else %}Repository{% endif %} ↗
             </a>
+            {% endif %}
         </div>
     </div>
 </article>

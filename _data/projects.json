@@ -137,8 +137,8 @@
         "PDF"
       ],
       "description": {
-        "en": "An Android reading application focused on EPUB and PDF reading, persistent reading position, flexible themes, and a cohesive long-form reading experience.",
-        "pt-BR": "Um aplicativo Android de leitura focado em EPUB e PDF, posição persistente, temas flexíveis e uma experiência coesa para leitura longa."
+        "en": "An Android reader for EPUBs and PDFs with customizable reading themes, saved reading position, and on-device OCR for scanned PDFs.",
+        "pt-BR": "Leitor Android de EPUB e PDF com temas de leitura ajustáveis, posição de leitura salva e OCR no dispositivo para PDFs escaneados."
       },
       "screenshot": null,
       "detail": {
@@ -155,15 +155,14 @@
           "pt-BR": "Marcadores, posição de leitura e organização da biblioteca"
         },
         {
-          "en": "Offline EPUB content search and PDF outline navigation",
-          "pt-BR": "Busca offline no conteúdo de EPUB e navegação pelo sumário de PDF"
+          "en": "Offline EPUB search, PDF outlines, and local OCR for scanned PDFs",
+          "pt-BR": "Busca offline em EPUB, sumário de PDFs e OCR local para PDFs escaneados"
         }
       ]
     },
     {
       "id": "phosphor-archive-desktop",
       "name": "Phosphor Archive — Desktop",
-      "repository_url": "https://github.com/MOTHblank/PhosphorArchive-Desktop",
       "type": {
         "code": "game",
         "label": {
@@ -172,15 +171,15 @@
         }
       },
       "status": {
-        "code": "active",
+        "code": "public",
         "label": {
-          "en": "Desktop port in development",
-          "pt-BR": "Port desktop em desenvolvimento"
+          "en": "Windows build available",
+          "pt-BR": "Versão para Windows disponível"
         }
       },
       "platform": {
-        "en": "Windows / Linux / macOS",
-        "pt-BR": "Windows / Linux / macOS"
+        "en": "Windows",
+        "pt-BR": "Windows"
       },
       "tech": [
         "Kotlin",
@@ -212,7 +211,8 @@
       ],
       "related_apps": [
         "phosphor-archive"
-      ]
+      ],
+      "download_url": "https://mothblank.itch.io/phosphor-archive"
     },
     {
       "id": "placecheck",
@@ -331,13 +331,13 @@
       "status": {
         "code": "public",
         "label": {
-          "en": "Public builds",
-          "pt-BR": "Builds públicos"
+          "en": "Setup and portable builds",
+          "pt-BR": "Instalador e versão portátil"
         }
       },
       "platform": {
-        "en": "Windows / Linux",
-        "pt-BR": "Windows / Linux"
+        "en": "Windows (x86-64)",
+        "pt-BR": "Windows (x86-64)"
       },
       "tech": [
         "Rust",
@@ -366,7 +366,8 @@
           "en": "Consolidated streaming-chat connectivity",
           "pt-BR": "Conectividade consolidada com chats de streaming"
         }
-      ]
+      ],
+      "download_url": "https://github.com/MOTHblank/pokeidle-addons/releases/latest"
     }
   ]
 }

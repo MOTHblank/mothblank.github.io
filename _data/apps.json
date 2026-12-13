@@ -77,12 +77,12 @@
           "pt-BR": "Produção"
         },
         "summary": {
-          "en": "Available on Android and desktop",
-          "pt-BR": "Disponível para Android e desktop"
+          "en": "Available on Android and Windows",
+          "pt-BR": "Disponível para Android e Windows"
         },
         "detail": {
-          "en": "Phosphor Archive is publicly available on Google Play for Android and on itch.io for Windows, Linux, and macOS.",
-          "pt-BR": "Phosphor Archive está disponível publicamente na Google Play para Android e no itch.io para Windows, Linux e macOS."
+          "en": "Get the Android edition on Google Play or the Windows edition on itch.io.",
+          "pt-BR": "A edição Android está no Google Play e a edição Windows, no itch.io."
         }
       },
       "play_url": "https://play.google.com/store/apps/details?id=com.mothblank.phosphorarchive",
@@ -109,8 +109,8 @@
         "pt-BR": "Visão geral"
       },
       "description": {
-        "en": "A stylized arcade space shooter with retro CRT phosphor emulation, dynamic bloom, campaign sectors, Endless mode, and responsive controls. Available on Android, Windows, Linux, and macOS.",
-        "pt-BR": "Um shooter espacial arcade estilizado com emulação de fósforo CRT, bloom dinâmico, campanha, modo infinito e controles responsivos. Disponível para Android, Windows, Linux e macOS."
+        "en": "A stylized arcade space shooter with retro CRT phosphor emulation, dynamic bloom, campaign sectors, Endless mode, and responsive controls. Available on Android and Windows.",
+        "pt-BR": "Um shooter espacial arcade estilizado com emulação de fósforo CRT, bloom dinâmico, campanha, modo infinito e controles responsivos. Disponível para Android e Windows."
       },
       "icon": "/assets/icons/phosphor.svg",
       "terms": {
@@ -121,7 +121,7 @@
     },
     {
       "id": "hestia-tuner",
-      "name": "Hestia Tuner",
+      "name": "Hestia Tuner & Metronome",
       "package": "com.mothblank.hestiatuner",
       "type": {
         "en": "Android Utility",
@@ -134,12 +134,12 @@
           "pt-BR": "Produção"
         },
         "summary": {
-          "en": "Available in production",
-          "pt-BR": "Disponível em produção"
+          "en": "Available on Google Play",
+          "pt-BR": "Disponível no Google Play"
         },
         "detail": {
-          "en": "Hestia Tuner is the currently released Android utility, with ongoing stability, compatibility, layout, and pitch-analysis refinements.",
-          "pt-BR": "Hestia Tuner é o utilitário Android atualmente lançado, com melhorias contínuas de estabilidade, compatibilidade, layout e análise de afinação."
+          "en": "The Android app combines a chromatic tuner and a metronome that can keep running in the background.",
+          "pt-BR": "O app Android reúne um afinador cromático e um metrônomo que pode continuar tocando em segundo plano."
         }
       },
       "play_url": "https://play.google.com/store/apps/details?id=com.mothblank.hestiatuner",
@@ -166,8 +166,8 @@
         "pt-BR": "Visão geral"
       },
       "description": {
-        "en": "A high-precision guitar tuner and mechanical metronome app. Uses optimized McLeod Pitch Method (MPM) frequency analysis for accurate tuning, and a foreground service for solid metronome timing.",
-        "pt-BR": "Afinador de guitarra de alta precisão e metrônomo mecânico. Usa análise MPM otimizada para afinação estável e um serviço em primeiro plano para manter o tempo do metrônomo."
+        "en": "A chromatic tuner for guitar, bass, ukulele, and other instruments, plus a metronome with adjustable tempo, beats per measure, and optional background playback.",
+        "pt-BR": "Afinador cromático para guitarra, baixo, ukulele e outros instrumentos, com metrônomo de andamento e tempos por compasso ajustáveis e reprodução opcional em segundo plano."
       },
       "icon": "/assets/icons/hestia.svg"
     },

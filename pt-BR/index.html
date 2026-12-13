@@ -16,9 +16,15 @@ permalink: "/pt-BR/index.html"
         <nav class="catalog-jump" aria-label="Seções do portfólio">
             <a href="#apps">Apps e lançamentos</a>
             <a href="#projects">Projetos e experimentos</a>
-            <a href="{{ '/pt-BR/releases.html' | relative_url }}">Histórico de lançamentos</a>
+            {% assign home_ui = site.data.i18n[page.lang] %}
+            {% assign update_count = site.data.releases.size | plus: site.data.timeline_updates.size %}
+            {% if update_count > 0 %}
+            <a href="#latest">{{ home_ui.home_updates_title }}</a>
+            {% endif %}
         </nav>
     </section>
+
+    {% include home-updates.html %}
 
     <section class="portfolio-section" id="apps" aria-labelledby="apps-title">
         <div class="portfolio-heading">
@@ -37,7 +43,7 @@ permalink: "/pt-BR/index.html"
         <div class="portfolio-heading">
             <p class="section-kicker">Trabalhos selecionados</p>
             <h2 id="projects-title">Projetos e experimentos</h2>
-            <p>Uma seleção curada de repositórios públicos entre jogos, software Android, utilitários desktop, projetos web e experimentos técnicos. Projetos em andamento aparecem identificados como tal.</p>
+            <p>Uma seleção de projetos entre jogos, software Android, utilitários desktop, projetos web e experimentos técnicos. Projetos em andamento aparecem identificados como tal.</p>
         </div>
 
         <div class="project-filters" aria-label="Filtros de projetos" hidden>

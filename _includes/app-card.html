@@ -9,13 +9,14 @@
     </div>
     <div class="game-info">
         <span class="game-tag{% if app.theme == "emoji" %} emoji-tag{% elsif app.theme == "nota" %} nota-tag{% endif %}"{% if app.theme == "phosphor" %} style="color: var(--accent-cyan); border-color: var(--accent-cyan);"{% elsif app.theme == "hestia" %} style="color: var(--accent-amber); border-color: var(--accent-amber);"{% endif %}>{{ app.type[lang] }} · {{ app.status.label[lang] }}</span>
-        <h2 class="game-title">{{ app.name }}</h2>
+        <h2 class="game-title">{{ app.name | escape }}</h2>
         <p class="game-desc">{{ app.description[lang] }}</p>
         <div class="game-links">
             <a href="{{ app.overview[lang] }}" class="btn {% if app.theme == "emoji" %}btn-emoji{% elsif app.theme == "phosphor" %}btn-primary{% elsif app.theme == "hestia" %}btn-hestia{% else %}btn-nota{% endif %}">{{ app.overview_label[lang] }}</a>
             <a href="{{ app.privacy[lang] }}" class="btn btn-secondary{% if app.theme == "emoji" %} emoji-secondary{% elsif app.theme == "nota" %} nota-secondary{% endif %}"{% if app.theme == "hestia" %} style="--btn-color: var(--accent-amber); --btn-border: rgba(255,176,0,.45);"{% endif %}>{{ ui.privacy_policy }}</a>
             <a href="{{ app.eula[lang] }}" class="btn btn-secondary{% if app.theme == "emoji" %} emoji-secondary{% elsif app.theme == "nota" %} nota-secondary{% endif %}">EULA</a>
             {% if app.play_url %}<a href="{{ app.play_url }}" class="btn btn-store{% if app.theme == "hestia" %} btn-store-amber{% endif %}" target="_blank" rel="noopener noreferrer">{{ ui.google_play }} ↗</a>{% endif %}
+            {% if app.desktop_url %}<a href="{{ app.desktop_url | escape }}" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Windows · itch.io ↗</a>{% endif %}
             {% if app.testing_url %}<a href="{{ app.testing_url }}" class="btn {% if app.play_url %}btn-secondary{% else %}btn-store{% endif %}" target="_blank" rel="noopener noreferrer">{{ ui.join_test }} ↗</a>{% endif %}
         </div>
     </div>

@@ -12,7 +12,12 @@ layout: default
         <h1>{{ project.name | escape }}</h1>
         <p class="project-detail-lede">{{ project.description[page.lang] | escape }}</p>
         <div class="project-detail-links">
-            <a class="btn btn-primary" href="{{ project.repository_url }}" target="_blank" rel="noopener noreferrer">{% if page.lang == 'pt-BR' %}Ver repositório{% else %}View repository{% endif %} ↗</a>
+            {% if project.download_url %}
+            <a class="btn btn-primary" href="{{ project.download_url | escape }}" target="_blank" rel="noopener noreferrer">{% if page.lang == 'pt-BR' %}Baixar{% else %}Download{% endif %} ↗</a>
+            {% endif %}
+            {% if project.repository_url %}
+            <a class="btn {% if project.download_url %}btn-secondary{% else %}btn-primary{% endif %}" href="{{ project.repository_url }}" target="_blank" rel="noopener noreferrer">{% if page.lang == 'pt-BR' %}Ver repositório{% else %}View repository{% endif %} ↗</a>
+            {% endif %}
             <a class="btn btn-secondary" href="{% if page.lang == 'pt-BR' %}/pt-BR/index.html{% else %}/index.html{% endif %}#projects">{% if page.lang == 'pt-BR' %}Explorar projetos{% else %}Explore projects{% endif %}</a>
         </div>
     </header>

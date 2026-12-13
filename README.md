@@ -28,14 +28,14 @@ For Android product pages, add a `screenshots` array in `_data/apps.json` using 
 
 For a product-specific social card, create a **PNG or JPEG** with real app imagery (ideally 1200×630) and set `social_image` on the corresponding app record. Avoid naming an external social asset unless it exists at the exact committed path. The layout uses `/home.png` as fallback until then. Do not use decorative or fabricated UI images as though they were screenshots. The `social_image` entry is shared by both languages; use a language-neutral visual or specify page-level `social_image` for localized versions.
 
-## Release timeline
+## Homepage updates
 
-The English and Brazilian Portuguese timeline pages render static HTML from
-`_data/releases.json` and `_data/timeline_updates.json`. Visitors do not call GitHub's API.
-Each project gets one latest card, with earlier entries in a collapsible history.
-Add a bilingual headline, summary, and optional highlights in `_data/release_notes.json`
-under the GitHub release ID. The generator leaves this file untouched. New releases
-without editorial notes display their GitHub release title and an original notes link.
+Both homepages show the latest entries from `_data/releases.json` and
+`_data/timeline_updates.json`, with links to the original sources. Former timeline
+URLs redirect to the localized homepage section. Visitors do not call GitHub's API.
+
+Add a bilingual headline and summary in `_data/release_notes.json` under the GitHub
+release ID. The generator leaves this file untouched.
 
 - Run `node scripts/update-release-timeline.mjs` (Node 22+) to refresh the GitHub
   snapshot. It reads only public, stable releases from repositories in the project
