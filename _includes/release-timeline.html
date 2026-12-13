@@ -18,7 +18,7 @@
         <ul class="changelog-grid" role="list">
             {% for project in projects %}
                 {% assign entry = project.items | first %}
-                <li class="changelog-card{% if forloop.first %} changelog-card-lead{% endif %}" id="update-{{ project.name | slugify }}">
+                <li class="changelog-card{% if forloop.first %} changelog-card-lead{% endif %}">
                     {% include timeline-entry.html entry=entry %}
                 </li>
             {% endfor %}

@@ -16,15 +16,9 @@ permalink: "/pt-BR/index.html"
         <nav class="catalog-jump" aria-label="Seções do portfólio">
             <a href="#apps">Apps e lançamentos</a>
             <a href="#projects">Projetos e experimentos</a>
-            {% assign home_ui = site.data.i18n[page.lang] %}
-            {% assign update_count = site.data.releases.size | plus: site.data.timeline_updates.size %}
-            {% if update_count > 0 %}
-            <a href="#latest">{{ home_ui.home_updates_title }}</a>
-            {% endif %}
+            <a href="{{ '/pt-BR/releases.html' | relative_url }}">Histórico de lançamentos</a>
         </nav>
     </section>
-
-    {% include home-updates.html %}
 
     <section class="portfolio-section" id="apps" aria-labelledby="apps-title">
         <div class="portfolio-heading">
