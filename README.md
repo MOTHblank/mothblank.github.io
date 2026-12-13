@@ -32,6 +32,10 @@ For a product-specific social card, create a **PNG or JPEG** with real app image
 
 The English and Brazilian Portuguese timeline pages render static HTML from
 `_data/releases.json` and `_data/timeline_updates.json`. Visitors do not call GitHub's API.
+Each project gets one latest card, with earlier entries in a collapsible history.
+Add a bilingual headline, summary, and optional highlights in `_data/release_notes.json`
+under the GitHub release ID. The generator leaves this file untouched. New releases
+without editorial notes display their GitHub release title and an original notes link.
 
 - Run `node scripts/update-release-timeline.mjs` (Node 22+) to refresh the GitHub
   snapshot. It reads only public, stable releases from repositories in the project
@@ -41,7 +45,7 @@ The English and Brazilian Portuguese timeline pages render static HTML from
   artifact for review. Commit that snapshot (or run the command and commit its
   output) to update the published site. The workflow does not push or deploy.
 - To add a curated milestone, add an object to `_data/timeline_updates.json` with
-  `"kind": "update"`, `project`, `date` (`YYYY-MM-DD`), an HTTPS `url` to the public
+  `"kind": "update"` (or `"contribution"` for work in another project), `project`, `date` (`YYYY-MM-DD`), an HTTPS `url` to the public
   announcement, and `title` and `summary` objects with both `en` and `pt-BR` keys.
 
 Run `node --test tests/*.test.mjs` for search and timeline regression checks.

@@ -1,0 +1,44 @@
+{
+  "455730368": {
+    "en": {
+      "title": "Lighter Kick streaming is now the default",
+      "summary": "On Windows, Moth Controller uses the lighter streaming mode by default instead of downloading full video segments.",
+      "highlights": ["Hunt Atlas now hides hunts above the trainer’s current level."]
+    },
+    "pt-BR": {
+      "title": "Modo mais leve vira padrão nas lives da Kick",
+      "summary": "No Windows, o Moth Controller agora usa o modo leve por padrão em vez de baixar segmentos inteiros de vídeo.",
+      "highlights": ["O Hunt Atlas deixou de mostrar caçadas acima do nível atual do treinador."]
+    }
+  },
+  "454848135": {
+    "en": {
+      "title": "Hunt Atlas accounts for Bestiary and Prey bonuses",
+      "summary": "Hunt Atlas now uses active Prey effects and Bestiary damage bonuses in its estimates."
+    },
+    "pt-BR": {
+      "title": "Hunt Atlas passa a considerar bônus de Bestiário e Prey",
+      "summary": "O Hunt Atlas agora leva em conta os efeitos ativos de Prey e os bônus de dano do Bestiário nas estimativas."
+    }
+  },
+  "448557688": {
+    "en": {
+      "title": "Windows tray and Outland estimates fixed",
+      "summary": "This release improved restoring the app from the Windows tray and corrected the Outland items-per-hour calculation. Linux support ended with this release."
+    },
+    "pt-BR": {
+      "title": "Correções na bandeja do Windows e nas estimativas de Outland",
+      "summary": "A versão melhora a restauração do app pela bandeja do Windows e corrige o cálculo de itens por hora em Outland. O suporte ao Linux foi encerrado nesta versão."
+    }
+  },
+  "447814865": {
+    "en": {
+      "title": "Outland estimates use current drop rates",
+      "summary": "Hunt Atlas predictions now account for the drop rates reported by the game, including boss tokens and rare fragments."
+    },
+    "pt-BR": {
+      "title": "Estimativas de Outland usam as chances atuais de drops",
+      "summary": "As previsões do Hunt Atlas passam a usar as chances informadas pelo jogo, incluindo tokens de chefes e fragmentos raros."
+    }
+  }
+}

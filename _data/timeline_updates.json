@@ -1,5 +1,19 @@
 [
   {
+    "kind": "contribution",
+    "project": "Projeto RPG",
+    "date": "2026-12-11",
+    "url": "https://github.com/Leoz-v/projeto_rpg/pull/210",
+    "title": {
+      "en": "Quadrone character sheets land in Projeto RPG",
+      "pt-BR": "Fichas Quadrone chegam ao Projeto RPG"
+    },
+    "summary": {
+      "en": "The character sheets now ship as part of the VTT, with inventory, spell preparation, and effects connected to the host.",
+      "pt-BR": "As fichas agora fazem parte do VTT, com inventário, preparação de magias e efeitos integrados ao host."
+    }
+  },
+  {
     "kind": "update",
     "project": "LumoraReader",
     "date": "2026-11-10",

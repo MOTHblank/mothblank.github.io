@@ -28,12 +28,14 @@ test('returns recent public stable releases, limits noisy projects, and ignores 
             release('First', 9, { html_url: 'https://example.org/download' }), release('First', 10, { published_at: null }),
         ],
         '/repos/MOTHblank/Second': { private: false, full_name: 'MOTHblank/Second' },
-        '/repos/MOTHblank/Second/releases': [release('Second', 4, { body: 'not republished' })],
+        '/repos/MOTHblank/Second/releases': [release('Second', 4, { name: 'Readable release title', body: 'not republished' })],
         '/repos/MOTHblank/Private': { private: true, full_name: 'MOTHblank/Private' },
     });
     const rows = await collectReleases([project('First'), project('Second'), project('Private'), project('Unavailable'), project('first'), { repository_url: 'https://somewhere.invalid/MOTHblank/Third' }], request);
     assert.deepEqual(rows.map(({ title, project: name }) => [title, name]), [['v6', 'First'], ['v5', 'First'], ['v4', 'Second'], ['v3', 'First'], ['v2', 'First']]);
     assert.equal(rows[2].date, '2026-12-12T12:04:00.000Z');
+    assert.equal(rows[2].name, 'Readable release title');
+    assert.equal(rows[0].name, 'v6');
     assert.ok(!('body' in rows[2]));
     assert.ok(!seen.includes('/repos/MOTHblank/Private/releases'));
     assert.ok(!seen.includes('/repos/MOTHblank/first'));

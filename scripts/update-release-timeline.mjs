@@ -45,6 +45,7 @@ export async function collectReleases(projects, request = fetch) {
                 id: String(release.id),
                 project: project.name,
                 title: release.tag_name,
+                name: typeof release.name === 'string' && release.name.trim() ? release.name.trim() : release.tag_name,
                 date: new Date(release.published_at).toISOString(),
                 url: release.html_url,
             }))

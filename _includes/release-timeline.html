@@ -1,31 +1,50 @@
 {% assign ui = site.data.i18n[page.lang] %}
 {% assign entries = site.data.releases | concat: site.data.timeline_updates | sort: "date" | reverse %}
-<main id="main-content" tabindex="-1">
-    <section class="portfolio-section release-timeline" aria-labelledby="timeline-title">
-        <div class="portfolio-heading">
-            <p class="section-kicker">{{ ui.timeline_kicker }}</p>
-            <h1 id="timeline-title">{{ ui.timeline_title }}</h1>
-            <p>{{ ui.timeline_description }}</p>
-        </div>
-        {% if entries.size > 0 %}
-        <ol class="release-list" role="list">
-            {% for entry in entries limit: 24 %}
-            <li class="release-entry">
-                <time datetime="{{ entry.date | date: "%Y-%m-%d" }}">{{ entry.date | date: ui.timeline_date }}</time>
-                <div>
-                    <p class="release-project">{{ entry.project | escape }} · {% if entry.kind == 'release' %}{{ ui.timeline_release }}{% else %}{{ ui.timeline_update }}{% endif %}</p>
-                    {% if entry.kind == 'release' %}
-                    <h2><a href="{{ entry.url | escape }}">{{ entry.title | escape }}</a></h2>
-                    {% else %}
-                    <h2><a href="{{ entry.url | escape }}">{{ entry.title[page.lang] | escape }}</a></h2>
-                    <p>{{ entry.summary[page.lang] | escape }}</p>
-                    {% endif %}
-                </div>
-            </li>
-            {% endfor %}
-        </ol>
-        {% else %}
-        <p>{{ ui.timeline_empty }}</p>
+{% assign projects = entries | group_by: "project" %}
+{% assign archived = projects | where_exp: "project", "project.size > 1" %}
+<main id="main-content" class="changelog" tabindex="-1">
+    <header class="changelog-hero">
+        <p class="section-kicker">{{ ui.timeline_kicker }}</p>
+        <h1>{{ ui.timeline_title }}</h1>
+        <p>{{ ui.timeline_description }}</p>
+        {% if archived.size > 0 %}
+        <a class="changelog-jump" href="#release-history">{{ ui.timeline_archive }} <span aria-hidden="true">↓</span></a>
         {% endif %}
+    </header>
+
+    {% if projects.size > 0 %}
+    <section aria-labelledby="latest-updates">
+        <h2 class="changelog-section-title" id="latest-updates">{{ ui.timeline_latest }}</h2>
+        <ul class="changelog-grid" role="list">
+            {% for project in projects %}
+                {% assign entry = project.items | first %}
+                <li class="changelog-card{% if forloop.first %} changelog-card-lead{% endif %}">
+                    {% include timeline-entry.html entry=entry %}
+                </li>
+            {% endfor %}
+        </ul>
     </section>
+    {% else %}
+    <p>{{ ui.timeline_empty }}</p>
+    {% endif %}
+
+    {% if archived.size > 0 %}
+    <section class="changelog-history" id="release-history" aria-labelledby="archive-title" tabindex="-1">
+        <h2 class="changelog-section-title" id="archive-title">{{ ui.timeline_archive }}</h2>
+        {% for project in archived %}
+        {% assign earlier_count = project.size | minus: 1 %}
+        <details class="changelog-archive">
+            <summary>
+                <span>{{ project.name | escape }}</span>
+                <span class="changelog-count">{{ earlier_count }} {% if earlier_count == 1 %}{{ ui.timeline_earlier_one }}{% else %}{{ ui.timeline_earlier_many }}{% endif %}</span>
+            </summary>
+            <ol class="changelog-archive-list" role="list">
+                {% for entry in project.items offset: 1 %}
+                <li>{% include timeline-entry.html entry=entry %}</li>
+                {% endfor %}
+            </ol>
+        </details>
+        {% endfor %}
+    </section>
+    {% endif %}
 </main>
