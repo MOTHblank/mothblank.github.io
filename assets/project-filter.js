@@ -4,7 +4,9 @@
     const normalize = (value) => (value || "")
         .toLocaleLowerCase()
         .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "");
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
 
     catalogs.forEach((catalog) => {
         const filters = catalog.querySelector(".project-filters");
@@ -13,7 +15,12 @@
         const status = catalog.querySelector("[data-project-status-filter]");
         const count = catalog.querySelector("[data-project-count]");
         const empty = catalog.querySelector("[data-project-empty]");
-        const cards = Array.from(catalog.querySelectorAll("[data-project-card]"));
+        const cards = Array.from(catalog.querySelectorAll("[data-project-card]"), (element) => ({
+            element,
+            searchText: normalize(element.dataset.projectSearch),
+            type: element.dataset.projectType,
+            status: element.dataset.projectStatus,
+        }));
 
         if (filters) filters.hidden = false;
         if (count) count.hidden = false;
@@ -24,13 +31,13 @@
             const wantedStatus = status?.value || "all";
             let visible = 0;
 
-            cards.forEach((card) => {
-                const matchesQuery = !query || normalize(card.dataset.projectSearch).includes(query);
-                const matchesType = wantedType === "all" || card.dataset.projectType === wantedType;
-                const matchesStatus = wantedStatus === "all" || card.dataset.projectStatus === wantedStatus;
+            cards.forEach(({ element, searchText, type: cardType, status: cardStatus }) => {
+                const matchesQuery = searchText.includes(query);
+                const matchesType = wantedType === "all" || cardType === wantedType;
+                const matchesStatus = wantedStatus === "all" || cardStatus === wantedStatus;
                 const show = matchesQuery && matchesType && matchesStatus;
 
-                card.hidden = !show;
+                element.hidden = !show;
                 if (show) visible += 1;
             });
 
