@@ -3494,3 +3494,39 @@ main:focus {
         color: #1a1c1e;
     }
 }
+
+.release-list {
+    display: grid;
+    gap: .75rem;
+    margin-top: 1.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.release-entry {
+    display: grid;
+    grid-template-columns: minmax(8rem, auto) minmax(0, 1fr);
+    gap: .5rem 1.25rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--border-color);
+    border-inline-start: 3px solid var(--accent-cyan);
+    background: var(--bg-card);
+    overflow-wrap: anywhere;
+}
+
+.release-entry time,
+.release-project {
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: .875rem;
+}
+
+.release-entry h2 {
+    font-size: 1.2rem;
+}
+
+@media (max-width: 520px) {
+    .release-entry {
+        grid-template-columns: 1fr;
+    }
+}
