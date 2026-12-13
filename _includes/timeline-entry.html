@@ -18,12 +18,14 @@
         <time datetime="{{ entry.date | date: "%Y-%m-%d" }}">{{ entry.date | date: ui.timeline_date }}</time>
     </div>
     <p class="changelog-project">{{ entry.project | escape }}{% if entry.kind == 'release' %} <span>· {{ entry.title | escape }}</span>{% endif %}</p>
-    <h3>{{ title | escape }}</h3>
+    <h3>{% if include.preview_url %}<a href="{{ include.preview_url | escape }}">{{ title | escape }}</a>{% else %}{{ title | escape }}{% endif %}</h3>
     {% if summary %}<p class="changelog-description">{{ summary | escape }}</p>{% endif %}
-    {% if highlights.size > 0 %}
+    {% if highlights.size > 0 and include.preview_url == nil %}
     <ul class="changelog-highlights">
         {% for highlight in highlights %}<li>{{ highlight | escape }}</li>{% endfor %}
     </ul>
     {% endif %}
+    {% unless include.preview_url %}
     <a class="changelog-source" href="{{ entry.url | escape }}" aria-label="{{ source_label }}: {{ entry.project | escape }}{% if entry.kind == 'release' %} {{ entry.title | escape }}{% endif %}">{{ source_label }} <span aria-hidden="true">↗</span></a>
+    {% endunless %}
 </article>
