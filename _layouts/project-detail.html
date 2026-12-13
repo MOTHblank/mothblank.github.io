@@ -21,6 +21,16 @@ layout: default
             <a class="btn btn-secondary" href="{% if page.lang == 'pt-BR' %}/pt-BR/index.html{% else %}/index.html{% endif %}#projects">{% if page.lang == 'pt-BR' %}Explorar projetos{% else %}Explore projects{% endif %}</a>
         </div>
     </header>
+    {% if project.contributions %}
+    <section class="project-detail-section">
+        <h2>{% if page.lang == 'pt-BR' %}Contribuições integradas{% else %}Merged contributions{% endif %}</h2>
+        <ul>
+            {% for contribution in project.contributions %}
+            <li><a class="doc-link" href="{{ contribution.url | escape }}">{{ contribution.label[page.lang] | escape }}</a></li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
     {% if project.screenshot %}
     {% assign shot = project.screenshot %}
     <figure class="project-detail-media">

@@ -2,110 +2,182 @@
   "schema_version": 1,
   "projects": [
     {
-      "id": "signal-operator",
-      "name": "Signal Operator",
-      "repository_url": "https://github.com/MOTHblank/SignalOperator",
+      "id": "moth-controller",
+      "name": "Moth Controller",
+      "repository_url": "https://github.com/MOTHblank/pokeidle-addons",
       "type": {
-        "code": "game",
+        "code": "tool",
         "label": {
-          "en": "Game / simulation",
-          "pt-BR": "Jogo / simulação"
+          "en": "Desktop tool",
+          "pt-BR": "Ferramenta desktop"
+        }
+      },
+      "status": {
+        "code": "public",
+        "label": {
+          "en": "Setup and portable builds",
+          "pt-BR": "Instalador e versão portátil"
+        }
+      },
+      "platform": {
+        "en": "Windows (x86-64)",
+        "pt-BR": "Windows (x86-64)"
+      },
+      "tech": [
+        "Rust",
+        "Firefox",
+        "WebSocket"
+      ],
+      "description": {
+        "en": "A Windows companion for PokéIdle that brings multiple accounts, hunt planning, and stream chats into one desktop app.",
+        "pt-BR": "Aplicativo complementar para PokéIdle no Windows que reúne várias contas, planejamento de hunts e chats de streaming."
+      },
+      "screenshot": null,
+      "detail": {
+        "en": "Use separate account profiles, review your sessions, and compare hunting spots in Hunt Atlas. The public Windows builds are available as an installer or a portable executable.",
+        "pt-BR": "Use perfis separados por conta, reveja suas sessões e compare locais de caça no Hunt Atlas. A versão pública para Windows tem instalador e executável portátil."
+      },
+      "highlights": [
+        {
+          "en": "Multi-account background session management",
+          "pt-BR": "Gerenciamento de sessões de múltiplas contas em segundo plano"
+        },
+        {
+          "en": "Hunt Atlas for comparing viable hunting spots",
+          "pt-BR": "Hunt Atlas para comparar locais de caça viáveis"
+        },
+        {
+          "en": "Consolidated streaming-chat connectivity",
+          "pt-BR": "Conectividade consolidada com chats de streaming"
+        }
+      ],
+      "download_url": "https://github.com/MOTHblank/pokeidle-addons/releases/latest"
+    },
+    {
+      "id": "projeto-rpg",
+      "name": "Projeto RPG",
+      "repository_url": "https://github.com/Leoz-v/projeto_rpg",
+      "type": {
+        "code": "tool",
+        "label": {
+          "en": "Open-source contribution",
+          "pt-BR": "Contribuição de código aberto"
         }
       },
       "status": {
         "code": "active",
         "label": {
-          "en": "In development",
-          "pt-BR": "Em desenvolvimento"
+          "en": "Upstream contributions",
+          "pt-BR": "Contribuições integradas ao original"
         }
       },
       "platform": {
-        "en": "Android",
-        "pt-BR": "Android"
+        "en": "Windows / macOS / Linux",
+        "pt-BR": "Windows / macOS / Linux"
       },
       "tech": [
-        "Kotlin",
-        "Jetpack Compose",
-        "Android"
+        "Electron",
+        "TypeScript",
+        "React",
+        "SQLite"
       ],
       "description": {
-        "en": "A retro terminal-style radio operator simulator about tuning signals, decoding telemetry, correlating evidence, and deciding which communications can be trusted.",
-        "pt-BR": "Um simulador retrô de operador de rádio sobre sintonizar sinais, decodificar telemetria, correlacionar evidências e decidir em quais comunicações confiar."
+        "en": "Contributions to Leoz-v’s desktop virtual tabletop for D&D 5e, including the Quadrone character sheets and a searchable compendium.",
+        "pt-BR": "Contribuições à mesa virtual desktop de D&D 5e de Leoz-v, incluindo as fichas Quadrone e um compêndio pesquisável."
       },
       "screenshot": null,
       "detail": {
-        "en": "Tune unfamiliar transmissions, decode incomplete information, and connect evidence to determine which messages deserve trust. The investigation is built around uncertainty rather than a simple correct/incorrect switch.",
-        "pt-BR": "Sintonize transmissões desconhecidas, decodifique informações incompletas e conecte evidências para decidir em quais mensagens confiar. A investigação se baseia em incerteza, não em uma simples resposta certa ou errada."
+        "en": "Projeto RPG is maintained by Leoz-v. MOTHblank’s contributions were merged upstream and cover character sheets, campaign content, and faster saves during play.",
+        "pt-BR": "O Projeto RPG é mantido por Leoz-v. As contribuições de MOTHblank foram integradas ao repositório original e incluem fichas, conteúdo de campanha e gravações mais rápidas durante a sessão."
       },
       "highlights": [
         {
-          "en": "Radio calibration, signal interpretation, and decoding",
-          "pt-BR": "Calibração de rádio, interpretação de sinais e decodificação"
+          "en": "Ported and integrated the Quadrone character sheets into the VTT",
+          "pt-BR": "Portou e integrou as fichas Quadrone ao VTT"
         },
         {
-          "en": "Evidence correlation across intercepted communications",
-          "pt-BR": "Correlação de evidências entre comunicações interceptadas"
+          "en": "Unified compendium search while preserving Homebrew tools",
+          "pt-BR": "Unificou a busca do compêndio sem remover as ferramentas de Homebrew"
         },
         {
-          "en": "Persistent consequences for operator decisions",
-          "pt-BR": "Consequências persistentes das decisões do operador"
+          "en": "Reduced campaign writes to changed records",
+          "pt-BR": "Reduziu a gravação de campanhas aos registros alterados"
         }
       ],
-      "related_projects": [
-        "do-you-copy"
+      "contributions": [
+        {
+          "url": "https://github.com/Leoz-v/projeto_rpg/pull/210",
+          "label": {
+            "en": "Quadrone integration",
+            "pt-BR": "Integração das fichas Quadrone"
+          }
+        },
+        {
+          "url": "https://github.com/Leoz-v/projeto_rpg/pull/219",
+          "label": {
+            "en": "Compendium",
+            "pt-BR": "Compêndio"
+          }
+        },
+        {
+          "url": "https://github.com/Leoz-v/projeto_rpg/pull/223",
+          "label": {
+            "en": "Incremental campaign saves",
+            "pt-BR": "Gravação incremental de campanhas"
+          }
+        }
       ]
     },
     {
-      "id": "do-you-copy",
-      "name": "Do You Copy?",
-      "repository_url": "https://github.com/MOTHblank/DoYouCopy",
+      "id": "elden-bingo-ptbr",
+      "name": "Elden Bingo PT-BR",
+      "repository_url": "https://github.com/MOTHblank/EldenBingo-PTBR",
+      "download_url": "https://github.com/MOTHblank/EldenBingo-PTBR/releases/latest",
       "type": {
-        "code": "game",
+        "code": "tool",
         "label": {
-          "en": "Horror game",
-          "pt-BR": "Jogo de terror"
+          "en": "Community localization",
+          "pt-BR": "Localização da comunidade"
         }
       },
       "status": {
-        "code": "prototype",
+        "code": "public",
         "label": {
-          "en": "Playable foundation",
-          "pt-BR": "Base jogável"
+          "en": "Windows build available",
+          "pt-BR": "Versão para Windows disponível"
         }
       },
       "platform": {
-        "en": "Desktop / PC",
-        "pt-BR": "Desktop / PC"
+        "en": "Windows (x64)",
+        "pt-BR": "Windows (x64)"
       },
       "tech": [
-        "Godot 4.7",
-        "GDScript"
+        "C#",
+        ".NET 8",
+        "SFML"
       ],
       "description": {
-        "en": "A radio-operator horror game where identity verification is the main puzzle: callers can imitate voices, learn protocol, and force irreversible decisions.",
-        "pt-BR": "Um jogo de terror de operador de rádio em que verificar identidades é o quebra-cabeça central: vozes podem ser imitadas, protocolos aprendidos e decisões se tornam irreversíveis."
+        "en": "A Brazilian Portuguese localization fork of Elden Bingo, a tool for running and spectating Elden Ring bingo races. The interface can switch between English and Portuguese.",
+        "pt-BR": "Fork de localização para português do Brasil do Elden Bingo, ferramenta para organizar e acompanhar corridas de bingo de Elden Ring. A interface alterna entre inglês e português."
       },
       "screenshot": null,
       "detail": {
-        "en": "A horror game driven by voice, identity, and procedure. Suspicious callers may imitate familiar signals; authentication becomes more difficult as the operator learns which channels are safe.",
-        "pt-BR": "Um jogo de terror centrado em voz, identidade e procedimentos. Interlocutores suspeitos podem imitar sinais familiares; a autenticação fica mais difícil conforme o operador descobre quais canais são seguros."
+        "en": "Based on awsker’s Elden Bingo. The localization covers the interface and game terminology. The Windows download requires the .NET 8 Desktop Runtime.",
+        "pt-BR": "Baseado no Elden Bingo de awsker. A tradução abrange a interface e a terminologia do jogo. O download para Windows requer o .NET 8 Desktop Runtime."
       },
       "highlights": [
         {
-          "en": "Changing authentication challenges and suspicious transmissions",
-          "pt-BR": "Desafios de autenticação variáveis e transmissões suspeitas"
+          "en": "Switch between English and Brazilian Portuguese from the toolbar",
+          "pt-BR": "Alternância entre inglês e português do Brasil na barra de ferramentas"
         },
         {
-          "en": "Irreversible channel-quarantine decisions",
-          "pt-BR": "Decisões irreversíveis de quarentena de canais"
+          "en": "Localized board, race controls, and Elden Ring terminology",
+          "pt-BR": "Tabuleiro, controles de corrida e termos de Elden Ring traduzidos"
         },
         {
-          "en": "An authored, checkpointed sequence of radio contacts",
-          "pt-BR": "Uma sequência autoral de contatos por rádio com checkpoints"
+          "en": "Windows release ZIP with the translated interface",
+          "pt-BR": "Versão para Windows em ZIP com a interface traduzida"
         }
-      ],
-      "related_projects": [
-        "signal-operator"
       ]
     },
     {
@@ -161,108 +233,53 @@
       ]
     },
     {
-      "id": "phosphor-archive-desktop",
-      "name": "Phosphor Archive — Desktop",
+      "id": "signal-operator",
+      "name": "Signal Operator",
+      "repository_url": "https://github.com/MOTHblank/SignalOperator",
       "type": {
         "code": "game",
         "label": {
-          "en": "Arcade game",
-          "pt-BR": "Jogo arcade"
-        }
-      },
-      "status": {
-        "code": "public",
-        "label": {
-          "en": "Windows build available",
-          "pt-BR": "Versão para Windows disponível"
-        }
-      },
-      "platform": {
-        "en": "Windows",
-        "pt-BR": "Windows"
-      },
-      "tech": [
-        "Kotlin",
-        "LibGDX",
-        "Desktop"
-      ],
-      "description": {
-        "en": "A desktop port of the retro CRT-style Phosphor Archive shooter, with campaign sectors, vector-inspired effects, and endless survival.",
-        "pt-BR": "Um port desktop do shooter retrô Phosphor Archive, com setores de campanha, efeitos vetoriais de estilo CRT e sobrevivência infinita."
-      },
-      "screenshot": null,
-      "detail": {
-        "en": "A separate Kotlin/LibGDX desktop adaptation of the Phosphor Archive arcade shooter, with CRT-style vector rendering, campaign sectors, and endless survival. The Android release has its own product page.",
-        "pt-BR": "Uma adaptação desktop independente em Kotlin/LibGDX do shooter Phosphor Archive, com renderização vetorial de estilo CRT, setores de campanha e sobrevivência infinita. A versão Android tem sua própria página."
-      },
-      "highlights": [
-        {
-          "en": "Vector-inspired phosphor rendering with glow and trails",
-          "pt-BR": "Renderização vetorial com brilho e rastros de fósforo"
-        },
-        {
-          "en": "Five campaign sectors and an endless survival mode",
-          "pt-BR": "Cinco setores de campanha e um modo de sobrevivência infinito"
-        },
-        {
-          "en": "Desktop keyboard, mouse, and gamepad input",
-          "pt-BR": "Entrada por teclado, mouse e controle no desktop"
-        }
-      ],
-      "related_apps": [
-        "phosphor-archive"
-      ],
-      "download_url": "https://mothblank.itch.io/phosphor-archive"
-    },
-    {
-      "id": "placecheck",
-      "name": "Placecheck",
-      "repository_url": "https://github.com/MOTHblank/placecheck",
-      "type": {
-        "code": "web",
-        "label": {
-          "en": "Web project",
-          "pt-BR": "Projeto web"
+          "en": "Game / simulation",
+          "pt-BR": "Jogo / simulação"
         }
       },
       "status": {
         "code": "active",
         "label": {
-          "en": "MVP in development",
-          "pt-BR": "MVP em desenvolvimento"
+          "en": "In development",
+          "pt-BR": "Em desenvolvimento"
         }
       },
       "platform": {
-        "en": "Web",
-        "pt-BR": "Web"
+        "en": "Android",
+        "pt-BR": "Android"
       },
       "tech": [
-        "Django",
-        "Python",
-        "TypeScript",
-        "Vite"
+        "Kotlin",
+        "Jetpack Compose",
+        "Android"
       ],
       "description": {
-        "en": "A real-estate listing aggregator MVP with normalized ingestion, conservative deduplication, offer comparison, and source-aware inventory tracking.",
-        "pt-BR": "Um MVP agregador de anúncios imobiliários com ingestão normalizada, deduplicação conservadora, comparação de ofertas e acompanhamento de estoque por fonte."
+        "en": "An Android radio-operator game: tune noisy transmissions, decode partial messages, and cross-check the evidence before deciding which sources to trust.",
+        "pt-BR": "Um jogo de operador de rádio para Android: sintonize transmissões com interferência, decifre mensagens incompletas e cruze as pistas antes de decidir em quais fontes confiar."
       },
       "screenshot": null,
       "detail": {
-        "en": "An experimental real-estate search foundation that brings listings from different sources into a consistent structure while preserving provenance and reducing obvious duplicates.",
-        "pt-BR": "Uma base experimental de busca imobiliária que reúne anúncios de diferentes fontes em uma estrutura consistente, preserva a origem e reduz duplicatas evidentes."
+        "en": "Signal calibration affects what you recover from each transmission. Saved intercepts can be compared later, and decisions about whom to trust influence the campaign.",
+        "pt-BR": "A calibração do sinal muda o que você recupera de cada transmissão. As interceptações salvas podem ser comparadas depois, e as decisões sobre em quem confiar influenciam a campanha."
       },
       "highlights": [
         {
-          "en": "Normalized ingestion from external listing sources",
-          "pt-BR": "Ingestão normalizada de fontes externas de anúncios"
+          "en": "Analog-style radio tuning and oscilloscope calibration",
+          "pt-BR": "Sintonia de rádio em estilo analógico e calibração no osciloscópio"
         },
         {
-          "en": "Conservative duplicate detection and offer comparison",
-          "pt-BR": "Detecção conservadora de duplicatas e comparação de ofertas"
+          "en": "Saved evidence you can compare and annotate",
+          "pt-BR": "Pistas salvas para comparar e anotar"
         },
         {
-          "en": "Source-aware tracking of available properties",
-          "pt-BR": "Acompanhamento da disponibilidade de imóveis por fonte"
+          "en": "Campaign outcomes shaped by trust decisions",
+          "pt-BR": "Desfechos da campanha influenciados pelas decisões de confiança"
         }
       ]
     },
@@ -294,13 +311,13 @@
         "Nestopia"
       ],
       "description": {
-        "en": "A Super Mario Bros. speedrun practice tool with synchronized player, personal-best, and TAS views, ghost overlays, split comparison, and controller support.",
-        "pt-BR": "Uma ferramenta de treino para speedrun de Super Mario Bros. com visualizações sincronizadas do jogador, PB e TAS, ghosts, comparação de splits e suporte a controle."
+        "en": "A Windows practice tool for Super Mario Bros. speedruns, with synchronized ghost runs, persistent checkpoints, and split comparisons.",
+        "pt-BR": "Ferramenta de treino de speedrun de Super Mario Bros. para Windows, com ghosts sincronizados, checkpoints persistentes e comparação de splits."
       },
       "screenshot": null,
       "detail": {
-        "en": "A specialized practice environment for comparing a player's movement against personal-best and tool-assisted reference runs in synchronized views.",
-        "pt-BR": "Um ambiente de treino especializado para comparar os movimentos do jogador com recordes pessoais e referências TAS em visualizações sincronizadas."
+        "en": "Compare a run with a personal best or a tool-assisted reference. Bring your own compatible ROM and a matching reference replay; this is a source project, not a bundle of game files.",
+        "pt-BR": "Compare uma tentativa com seu recorde pessoal ou uma referência TAS. Use sua própria ROM compatível e um replay correspondente; o repositório não inclui arquivos do jogo."
       },
       "highlights": [
         {
@@ -312,62 +329,62 @@
           "pt-BR": "Sobreposições de ghosts e comparação de splits"
         },
         {
-          "en": "Controller-supported speedrun practice",
-          "pt-BR": "Treino de speedrun com suporte a controle"
+          "en": "Persistent practice checkpoints and controller support",
+          "pt-BR": "Checkpoints persistentes de treino e suporte a controle"
         }
       ]
     },
     {
-      "id": "moth-controller",
-      "name": "Moth Controller",
-      "repository_url": "https://github.com/MOTHblank/pokeidle-addons",
+      "id": "placecheck",
+      "name": "Placecheck",
+      "repository_url": "https://github.com/MOTHblank/placecheck",
       "type": {
-        "code": "tool",
+        "code": "web",
         "label": {
-          "en": "Desktop tool",
-          "pt-BR": "Ferramenta desktop"
+          "en": "Web project",
+          "pt-BR": "Projeto web"
         }
       },
       "status": {
-        "code": "public",
+        "code": "active",
         "label": {
-          "en": "Setup and portable builds",
-          "pt-BR": "Instalador e versão portátil"
+          "en": "Internal pilot",
+          "pt-BR": "Piloto interno"
         }
       },
       "platform": {
-        "en": "Windows (x86-64)",
-        "pt-BR": "Windows (x86-64)"
+        "en": "Web",
+        "pt-BR": "Web"
       },
       "tech": [
-        "Rust",
-        "Firefox",
-        "WebSocket"
+        "Django",
+        "Python",
+        "TypeScript",
+        "Vite"
       ],
       "description": {
-        "en": "A lightweight multi-account PokéIdle companion focused on low resource use, background sessions, hunt tracking, automation, and consolidated streaming-chat connectivity.",
-        "pt-BR": "Um companion leve para múltiplas contas do PokéIdle, focado em baixo consumo de recursos, sessões em segundo plano, acompanhamento de hunts, automações e conectividade consolidada com chats de streaming."
+        "en": "A residential listing search prototype tested with one source in Salvador and Campinas. It is not publicly deployed.",
+        "pt-BR": "Protótipo de busca de imóveis à venda, testado com uma única fonte em Salvador e Campinas. O serviço não está disponível publicamente."
       },
       "screenshot": null,
       "detail": {
-        "en": "A lightweight desktop companion for managing multiple PokéIdle sessions with an emphasis on long-running background use and visibility across accounts.",
-        "pt-BR": "Um companion desktop leve para gerenciar várias sessões de PokéIdle, com foco em uso prolongado em segundo plano e visibilidade entre contas."
+        "en": "The internal pilot focused on making one source reliable before adding others. It normalizes listings and preserves their source; cross-source comparisons are not part of the confirmed pilot.",
+        "pt-BR": "O piloto interno priorizou a confiabilidade de uma única fonte antes de adicionar outras. Ele normaliza os anúncios e preserva a origem; a comparação entre fontes não faz parte do piloto validado."
       },
       "highlights": [
         {
-          "en": "Multi-account background session management",
-          "pt-BR": "Gerenciamento de sessões de múltiplas contas em segundo plano"
+          "en": "Single-source ingestion validated in Salvador and Campinas",
+          "pt-BR": "Ingestão de uma única fonte validada em Salvador e Campinas"
         },
         {
-          "en": "Hunt tracking and automation controls",
-          "pt-BR": "Acompanhamento de hunts e controles de automação"
+          "en": "Normalized listings with the original source retained",
+          "pt-BR": "Anúncios normalizados com preservação da fonte original"
         },
         {
-          "en": "Consolidated streaming-chat connectivity",
-          "pt-BR": "Conectividade consolidada com chats de streaming"
+          "en": "Filters and recorded availability for the internal pilot",
+          "pt-BR": "Filtros e registro de disponibilidade no piloto interno"
         }
-      ],
-      "download_url": "https://github.com/MOTHblank/pokeidle-addons/releases/latest"
+      ]
     }
   ]
 }

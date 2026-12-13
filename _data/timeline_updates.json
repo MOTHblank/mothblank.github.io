@@ -26,19 +26,5 @@
       "en": "Readers can start OCR on scanned PDFs and see the indexing status.",
       "pt-BR": "Quem usa o app pode iniciar o OCR em PDFs escaneados e acompanhar o estado da indexação."
     }
-  },
-  {
-    "kind": "update",
-    "project": "Do You Copy?",
-    "date": "2026-11-04",
-    "url": "https://github.com/MOTHblank/DoYouCopy/commit/054d16b70b66c467a6f0e79d18b97f6baddbee17",
-    "title": {
-      "en": "A reconstruction timeline for the reference desk",
-      "pt-BR": "Linha do tempo de reconstrução na mesa de referência"
-    },
-    "summary": {
-      "en": "The reference desk adds a timeline for reconstructing events and a map for editing theories.",
-      "pt-BR": "A mesa de referência ganha uma linha do tempo para reconstruir eventos e um mapa para editar hipóteses."
-    }
   }
 ]
