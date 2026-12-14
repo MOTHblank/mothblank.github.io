@@ -2,15 +2,15 @@
   {
     "kind": "contribution",
     "project": "Projeto RPG",
-    "date": "2026-12-11",
-    "url": "https://github.com/Leoz-v/projeto_rpg/pull/210",
+    "date": "2026-12-14",
+    "url": "https://github.com/Leoz-v/projeto_rpg/releases/tag/v0.7.0",
     "title": {
-      "en": "Quadrone character sheets land in Projeto RPG",
-      "pt-BR": "Fichas Quadrone chegam ao Projeto RPG"
+      "en": "Quadrone ships in Projeto RPG 0.7.0",
+      "pt-BR": "Fichas Quadrone chegam ao Projeto RPG 0.7.0"
     },
     "summary": {
-      "en": "The character sheets now ship as part of the VTT, with inventory, spell preparation, and effects connected to the host.",
-      "pt-BR": "As fichas agora fazem parte do VTT, com inventário, preparação de magias e efeitos integrados ao host."
+      "en": "The public Windows and Linux release includes MOTHblank’s Quadrone character sheets and searchable Compendium.",
+      "pt-BR": "A versão pública para Windows e Linux inclui as fichas Quadrone e o compêndio com busca, contribuições de MOTHblank."
     }
   },
   {
